@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f4d3e"/>
+      <stop offset="1" stop-color="#16281f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g stroke="#4d7861" stroke-width="10" opacity="0.45">
+    <line x1="150" y1="520" x2="150" y2="880"/>
+    <line x1="330" y1="520" x2="330" y2="880"/>
+    <line x1="510" y1="520" x2="510" y2="880"/>
+    <line x1="690" y1="520" x2="690" y2="880"/>
+    <line x1="870" y1="520" x2="870" y2="880"/>
+    <line x1="1050" y1="520" x2="1050" y2="880"/>
+    <line x1="60" y1="600" x2="1140" y2="600"/>
+    <line x1="60" y1="780" x2="1140" y2="780"/>
+  </g>
+  <g fill="none" stroke="#c3d5c9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="translate(552,300) scale(4)">
+    <path d="M4 3 2 5v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/>
+    <path d="M6 8h4"/><path d="M6 18h4"/>
+    <path d="m12 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/>
+    <path d="M14 8h4"/><path d="M14 18h4"/>
+    <path d="m20 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/>
+  </g>
+  <text x="600" y="530" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#e1eae3">Fencing Photo</text>
+  <text x="600" y="582" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#9ab8a5">Replace with public/images/work-fence.jpg</text>
+</svg>
